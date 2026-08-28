@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(120deg, #4fa1ff, hsl(177, 73%, 50%));
+    background: linear-gradient(120deg, #042041, hsl(300, 73%, 19%));
     color: #fff;
     min-height: 100vh;
     display: flex;
@@ -57,7 +57,7 @@ main {
     margin-top: 10px;
     padding: 10px 50px;
     background: #fff;
-    color:#dd2476;
+    color:#2419b8;
     text-decoration: none;
     border-radius: 8px;
     font-weight: bold;
